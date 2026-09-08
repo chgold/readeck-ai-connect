@@ -1,0 +1,13 @@
+{
+  "name": "readeck-ai-connect",
+  "version": "1.0.0",
+  "description": "Readeck AI Connect — read-it-later tools: bookmarks CRUD, article, labels, collections CRUD, annotations CRUD, profile, import. Servio Protocol sidecar over the Readeck REST API.",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "keywords": ["readeck", "bookmarks", "read-it-later", "annotations", "ai", "mcp", "servio"],
+  "author": "Gold Technology",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/chgold/readeck-ai-connect.git" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+}
