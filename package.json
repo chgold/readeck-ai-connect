@@ -1,9 +1,12 @@
 {
   "name": "readeck-ai-connect",
-  "version": "1.0.0",
-  "description": "Readeck AI Connect — read-it-later tools: bookmarks CRUD, article, labels, collections CRUD, annotations CRUD, profile, import. Servio Protocol sidecar over the Readeck REST API.",
+  "version": "2.0.0",
+  "description": "Readeck AI Connect — Goldnat Servio sidecar for Readeck (read-it-later): read-only tools over its REST API (bookmarks, article text, labels, collections, annotations). Read-only token required, hide-lists for labels and sites, URL / note redaction. OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
   "keywords": ["readeck", "bookmarks", "read-it-later", "annotations", "ai", "mcp", "servio"],
   "author": "Gold Technology",
   "license": "MIT",
